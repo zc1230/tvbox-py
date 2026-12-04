@@ -803,15 +803,6 @@
       "filterable": 0
     },
     {
-      "key": "py_src_857f3989",
-      "name": "自动同步测试",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E6%9C%AA%E5%91%BD%E5%90%8D/_%E8%87%AA%E5%8A%A8%E5%90%8C%E6%AD%A5%E6%B5%8B%E8%AF%95.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "py_amandao_5ca8cfcd",
       "name": "amandao",
       "type": 3,
