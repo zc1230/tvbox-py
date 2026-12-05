@@ -20,10 +20,37 @@
       "filterable": 0
     },
     {
+      "key": "py_amandao_0c1c5b15",
+      "name": "amandao",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/18%2B/amandao.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_cartoonporno_9d6ed6b8",
+      "name": "cartoonporno",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/18%2B/cartoonporno.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "py_H_6e96c210",
       "name": "H短剧聚合",
       "type": 3,
       "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/18%2B/H%E7%9F%AD%E5%89%A7%E8%81%9A%E5%90%88.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_jable_ed04ccb5",
+      "name": "jable",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/18%2B/jable.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -339,6 +366,15 @@
       "name": "一线黑料",
       "type": 3,
       "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/18%2B/%E4%B8%80%E7%BA%BF%E9%BB%91%E6%96%99.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_5d9a139a",
+      "name": "杏色吧",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/18%2B/%E6%9D%8F%E8%89%B2%E5%90%A7.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -803,37 +839,28 @@
       "filterable": 0
     },
     {
-      "key": "py_amandao_5ca8cfcd",
-      "name": "amandao",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E6%9C%AA%E5%91%BD%E5%90%8D/amandao.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "py_cartoonporno_321df3a8",
-      "name": "cartoonporno",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E6%9C%AA%E5%91%BD%E5%90%8D/cartoonporno.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "py_jable_12206a9d",
-      "name": "jable",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E6%9C%AA%E5%91%BD%E5%90%8D/jable.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "py_livehub_04a6275d",
       "name": "livehub",
       "type": 3,
       "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E6%9C%AA%E5%91%BD%E5%90%8D/livehub.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_v31_731c377d",
+      "name": "抖音下载v31",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E6%9C%AA%E5%91%BD%E5%90%8D/%E6%8A%96%E9%9F%B3%E4%B8%8B%E8%BD%BDv31.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_1_c9aa685e",
+      "name": "资源管理 (1)",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E6%9C%AA%E5%91%BD%E5%90%8D/%E8%B5%84%E6%BA%90%E7%AE%A1%E7%90%86%20%281%29.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -1005,6 +1032,78 @@
       "name": "黑桃短剧",
       "type": 3,
       "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E7%9F%AD%E5%89%A7/%E9%BB%91%E6%A1%83%E7%9F%AD%E5%89%A7.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_cbdd2e37",
+      "name": "二小免登录夸克",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E7%BD%91%E7%9B%98/%E4%BA%8C%E5%B0%8F%E5%85%8D%E7%99%BB%E5%BD%95%E5%A4%B8%E5%85%8B.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_8f8816f0",
+      "name": "多多免登录夸克",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E7%BD%91%E7%9B%98/%E5%A4%9A%E5%A4%9A%E5%85%8D%E7%99%BB%E5%BD%95%E5%A4%B8%E5%85%8B.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_bcf2efdf",
+      "name": "快映免登录夸克",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E7%BD%91%E7%9B%98/%E5%BF%AB%E6%98%A0%E5%85%8D%E7%99%BB%E5%BD%95%E5%A4%B8%E5%85%8B.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_82e88824",
+      "name": "木偶免登录夸克",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E7%BD%91%E7%9B%98/%E6%9C%A8%E5%81%B6%E5%85%8D%E7%99%BB%E5%BD%95%E5%A4%B8%E5%85%8B.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_a887c5f3",
+      "name": "欧歌免登录夸克",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E7%BD%91%E7%9B%98/%E6%AC%A7%E6%AD%8C%E5%85%8D%E7%99%BB%E5%BD%95%E5%A4%B8%E5%85%8B.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_175b1ad5",
+      "name": "玩偶免登录夸克",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E7%BD%91%E7%9B%98/%E7%8E%A9%E5%81%B6%E5%85%8D%E7%99%BB%E5%BD%95%E5%A4%B8%E5%85%8B.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_68a9ef26",
+      "name": "花卷免登录夸克",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E7%BD%91%E7%9B%98/%E8%8A%B1%E5%8D%B7%E5%85%8D%E7%99%BB%E5%BD%95%E5%A4%B8%E5%85%8B.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_4468fadd",
+      "name": "虎斑免登录夸克",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E7%BD%91%E7%9B%98/%E8%99%8E%E6%96%91%E5%85%8D%E7%99%BB%E5%BD%95%E5%A4%B8%E5%85%8B.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
