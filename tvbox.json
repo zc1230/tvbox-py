@@ -3494,19 +3494,19 @@
       "filterable": 0
     },
     {
-      "key": "py_src_0d6f4294",
-      "name": "红果显季预约",
+      "key": "py_src_48cabe99",
+      "name": "红果显季-修复版",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%9F%AD%E5%89%A7/%E7%BA%A2%E6%9E%9C%E6%98%BE%E5%AD%A3%E9%A2%84%E7%BA%A6.py",
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%9F%AD%E5%89%A7/%E7%BA%A2%E6%9E%9C%E6%98%BE%E5%AD%A3-%E4%BF%AE%E5%A4%8D%E7%89%88.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
     },
     {
-      "key": "py_src_48cabe99",
-      "name": "红果显季-修复版",
+      "key": "py_src_0d6f4294",
+      "name": "红果显季预约",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%9F%AD%E5%89%A7/%E7%BA%A2%E6%9E%9C%E6%98%BE%E5%AD%A3-%E4%BF%AE%E5%A4%8D%E7%89%88.py",
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%9F%AD%E5%89%A7/%E7%BA%A2%E6%9E%9C%E6%98%BE%E5%AD%A3%E9%A2%84%E7%BA%A6.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
