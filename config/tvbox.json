@@ -1901,15 +1901,6 @@
       "filterable": 0
     },
     {
-      "key": "py_ZN_46e02235",
-      "name": "精仙阁@ZN版",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/18%2B/%E1%B5%80%E2%81%B4%E7%B2%BE%E4%BB%99%E9%98%81%40ZN%E7%89%88.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "py_src_f0f9424a",
       "name": "美不胜收(免翻)",
       "type": 3,
@@ -2963,15 +2954,6 @@
       "filterable": 0
     },
     {
-      "key": "py_6vZN_876f9933",
-      "name": "6v电影@ZN版",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E1%B5%80%E2%81%B46v%E7%94%B5%E5%BD%B1%40ZN%E7%89%88.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "py_AnyShortZN_4091c046",
       "name": "AnyShort@ZN版",
       "type": 3,
@@ -3197,15 +3179,6 @@
       "filterable": 0
     },
     {
-      "key": "py_src_3d651bba",
-      "name": "看看剧",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E1%B5%80%E2%81%B4%E7%9C%8B%E7%9C%8B%E5%89%A7.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "py_ZN_8cff4b3d",
       "name": "菜菜@ZN版",
       "type": 3,
@@ -3291,15 +3264,6 @@
       "name": "多聚",
       "type": 3,
       "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E5%A4%9A%E8%81%9A.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "py_407_0d36f08f",
-      "name": "师兄407",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E5%B8%88%E5%85%84407.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -3494,28 +3458,10 @@
       "filterable": 0
     },
     {
-      "key": "py_src_48cabe99",
-      "name": "红果显季-修复版",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%9F%AD%E5%89%A7/%E7%BA%A2%E6%9E%9C%E6%98%BE%E5%AD%A3-%E4%BF%AE%E5%A4%8D%E7%89%88.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "py_src_0d6f4294",
       "name": "红果显季预约",
       "type": 3,
       "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%9F%AD%E5%89%A7/%E7%BA%A2%E6%9E%9C%E6%98%BE%E5%AD%A3%E9%A2%84%E7%BA%A6.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "py_src_197fa0ec",
-      "name": "红果短剧修复-黑大帅",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%9F%AD%E5%89%A7/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7%E4%BF%AE%E5%A4%8D-%E9%BB%91%E5%A4%A7%E5%B8%85.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
