@@ -2,15 +2,6 @@
   "spider": "",
   "sites": [
     {
-      "key": "py_1234_c32c9dd9",
-      "name": "[影视]1234影视",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D1234%E5%BD%B1%E8%A7%86.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "py_323_f5f057de",
       "name": "[影视]323影视",
       "type": 3,
@@ -906,15 +897,6 @@
       "name": "[影视]kanju",
       "type": 3,
       "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/kanju.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "py_1234_7dfc021c",
-      "name": "[影视]1234影视",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E1%B5%80%E2%81%B41234%E5%BD%B1%E8%A7%86.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
