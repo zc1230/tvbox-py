@@ -245,15 +245,6 @@
       "filterable": 0
     },
     {
-      "key": "py_4K_168170e4",
-      "name": "[影视]剧下饭4K",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%89%A7%E4%B8%8B%E9%A5%AD4K.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "py_src_c4bb710a",
       "name": "[影视]剧圈影视",
       "type": 3,
@@ -303,15 +294,6 @@
       "name": "[影视]厂长影视",
       "type": 3,
       "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%8E%82%E9%95%BF%E5%BD%B1%E8%A7%86.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "py_4K_f563c2f8",
-      "name": "[影视]咕噜咕噜4K",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%92%95%E5%99%9C%E5%92%95%E5%99%9C4K.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
