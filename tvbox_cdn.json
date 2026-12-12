@@ -2,15 +2,6 @@
   "spider": "",
   "sites": [
     {
-      "key": "py_323_f5f057de",
-      "name": "[影视]323影视",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D323%E5%BD%B1%E8%A7%86.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "py_37_bad6988b",
       "name": "[影视]37电影网",
       "type": 3,
