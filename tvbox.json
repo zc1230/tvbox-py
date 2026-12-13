@@ -2,6 +2,15 @@
   "spider": "",
   "sites": [
     {
+      "key": "py_52_67a36cd4",
+      "name": "[影视]52影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/52%E5%BD%B1%E9%99%A2.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "py_37_bad6988b",
       "name": "[影视]37电影网",
       "type": 3,
@@ -875,6 +884,42 @@
       "filterable": 0
     },
     {
+      "key": "py_miguo_7f451d5f",
+      "name": "[影视]miguo",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/miguo.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_pomo_27c9c69e",
+      "name": "[影视]pomo",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/pomo.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_ptt_bee723ce",
+      "name": "[影视]ptt个人镜像站",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/ptt%E4%B8%AA%E4%BA%BA%E9%95%9C%E5%83%8F%E7%AB%99.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_pyanime_e78902d2",
+      "name": "[影视]py anime",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/py_anime.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "py_4K_07896159",
       "name": "[影视]4K影视",
       "type": 3,
@@ -1172,6 +1217,15 @@
       "filterable": 0
     },
     {
+      "key": "py_src_6e85d3e4",
+      "name": "[影视]一起看",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E4%B8%80%E8%B5%B7%E7%9C%8B.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "py_src_e47c0499",
       "name": "[影视]全站聚合-修复版",
       "type": 3,
@@ -1190,6 +1244,15 @@
       "filterable": 0
     },
     {
+      "key": "py_src_e5c7acc7",
+      "name": "[影视]动漫共和国",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E5%8A%A8%E6%BC%AB%E5%85%B1%E5%92%8C%E5%9B%BD.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "py_src_e3e6b9aa",
       "name": "[影视]咕噜",
       "type": 3,
@@ -1199,10 +1262,28 @@
       "filterable": 0
     },
     {
+      "key": "py_src_8d770604",
+      "name": "[影视]壳儿",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E5%A3%B3%E5%84%BF.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "py_src_8677347b",
       "name": "[影视]多聚",
       "type": 3,
       "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E5%A4%9A%E8%81%9A.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_056cd733",
+      "name": "[影视]大黄鸭影院",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E5%A4%A7%E9%BB%84%E9%B8%AD%E5%BD%B1%E9%99%A2.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -1230,6 +1311,24 @@
       "name": "[影视]瓜子",
       "type": 3,
       "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E7%93%9C%E5%AD%90.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_5ddcf0ba",
+      "name": "[影视]看剧么",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E7%9C%8B%E5%89%A7%E4%B9%88.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_0e49380a",
+      "name": "[影视]西瓜",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E8%A5%BF%E7%93%9C.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -3341,10 +3440,28 @@
       "filterable": 0
     },
     {
+      "key": "py_DJ_b36406d6",
+      "name": "[直播]皮狗DJ站",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%9B%B4%E6%92%AD/%E7%9A%AE%E7%8B%97DJ%E7%AB%99.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "py_src_2ba850d0",
       "name": "[直播]聚合平台",
       "type": 3,
       "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%9B%B4%E6%92%AD/%E8%81%9A%E5%90%88%E5%B9%B3%E5%8F%B0.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_f5a31027",
+      "name": "[直播]蜘蛛直播",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%9B%B4%E6%92%AD/%E8%9C%98%E8%9B%9B%E7%9B%B4%E6%92%AD.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -3417,6 +3534,24 @@
       "name": "[短剧]红果显季预约",
       "type": 3,
       "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%9F%AD%E5%89%A7/%E7%BA%A2%E6%9E%9C%E6%98%BE%E5%AD%A3%E9%A2%84%E7%BA%A6.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_a6ce0628",
+      "name": "[短剧]红果弹窗登录版",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%9F%AD%E5%89%A7/%E7%BA%A2%E6%9E%9C%E5%BC%B9%E7%AA%97%E7%99%BB%E5%BD%95%E7%89%88.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_d2dcfdac",
+      "name": "[短剧]红果短剧播放重构版",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E7%9F%AD%E5%89%A7/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7%E6%92%AD%E6%94%BE%E9%87%8D%E6%9E%84%E7%89%88.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
