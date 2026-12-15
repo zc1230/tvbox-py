@@ -344,6 +344,15 @@
       "filterable": 0
     },
     {
+      "key": "py_src_5a4ba170",
+      "name": "[影视]拾光影视",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E6%8B%BE%E5%85%89%E5%BD%B1%E8%A7%86.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "py_AI_bafd6399",
       "name": "[影视]搜剧AI",
       "type": 3,
