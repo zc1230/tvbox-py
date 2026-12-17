@@ -812,6 +812,15 @@
       "filterable": 0
     },
     {
+      "key": "py_src_e9439521",
+      "name": "[影视]金牌影院",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E5%BD%B1%E8%A7%86/%E9%87%91%E7%89%8C%E5%BD%B1%E9%99%A2.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "py_18AV_020855fb",
       "name": "[18+]18AV",
       "type": 3,
