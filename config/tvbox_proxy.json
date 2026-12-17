@@ -794,6 +794,15 @@
       "filterable": 0
     },
     {
+      "key": "py_src_9df4ed08",
+      "name": "[影视]毒舌电影",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E6%AF%92%E8%88%8C%E7%94%B5%E5%BD%B1.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "py_src_5ddcf0ba",
       "name": "[影视]看剧么",
       "type": 3,
