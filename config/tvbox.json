@@ -812,6 +812,15 @@
       "filterable": 0
     },
     {
+      "key": "py_TV_0a674ee4",
+      "name": "[影视]洛雪TV",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E6%B4%9B%E9%9B%AATV.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "py_src_f9650dbd",
       "name": "[影视]爱追剧",
       "type": 3,
