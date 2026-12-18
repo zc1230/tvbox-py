@@ -803,6 +803,15 @@
       "filterable": 0
     },
     {
+      "key": "py_src_f9650dbd",
+      "name": "[影视]爱追剧",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E7%88%B1%E8%BF%BD%E5%89%A7.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "py_src_5ddcf0ba",
       "name": "[影视]看剧么",
       "type": 3,
