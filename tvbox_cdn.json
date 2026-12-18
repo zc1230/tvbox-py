@@ -794,6 +794,15 @@
       "filterable": 0
     },
     {
+      "key": "py_src_3dc73b77",
+      "name": "[影视]影视大全",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E5%BD%B1%E8%A7%86/%E5%BD%B1%E8%A7%86%E5%A4%A7%E5%85%A8.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "py_src_b67d6f51",
       "name": "[影视]橘汁",
       "type": 3,
