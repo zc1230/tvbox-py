@@ -2,6 +2,15 @@
   "spider": "",
   "sites": [
     {
+      "key": "py_src_c8bcf309",
+      "name": "[影视]映像星球",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E6%98%A0%E5%83%8F%E6%98%9F%E7%90%83.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "py_TV_7658f83f",
       "name": "[影视]凡客TV",
       "type": 3,
