@@ -2,6 +2,24 @@
   "spider": "",
   "sites": [
     {
+      "key": "py_TV_7658f83f",
+      "name": "[影视]凡客TV",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%87%A1%E5%AE%A2TV.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_45ef24e6",
+      "name": "[影视]剧踪影院",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%89%A7%E8%B8%AA%E5%BD%B1%E9%99%A2.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "py_src_e0292ae6",
       "name": "[影视]片库",
       "type": 3,
