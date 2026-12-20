@@ -857,6 +857,15 @@
       "filterable": 0
     },
     {
+      "key": "py_src_e0292ae6",
+      "name": "[影视]片库",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E7%89%87%E5%BA%93.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "py_src_5ddcf0ba",
       "name": "[影视]看剧么",
       "type": 3,
