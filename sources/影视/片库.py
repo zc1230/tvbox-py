@@ -1,10 +1,11 @@
 # -*- coding: utf-8 -*-
 """片库（4k01.pianku.online）TVBox / 影视仓单文件 Python 源。
 
-站点为苹果 CMS 模板：分类 /vodtype/<id>.html，分页 /vodtype/<id>-<page>.html，
-详情 /voddetail/<id>.html，选集播放页 /vodplay/<id>-<sid>-<nid>.html。
-播放页的 player_aaaa.url 可能是自有 HLS，也可能是腾讯、优酷、B站、爱奇艺等平台页；
-只有确认是 m3u8/mp4 的地址才返回 parse=0，其余交给宿主网页嗅探。
+站点为苹果 CMS 模板：分类 /vodtype/<id>.html（第 2 页起 /vodtype/<id>-<page>.html），
+详情 /voddetail/<id>.html，播放页 /vodplay/<id>-<sid>-<nid>.html，
+搜索 /vodsearch/-------------.html?wd=<关键词>（翻页加 &page=N）。
+播放页 player_aaaa 的 url 可能是自有 HLS，也可能是腾讯、优酷、奇异、B站等平台页；
+只有实测确认的 m3u8/mp4 媒体地址才返回 parse=0，其余交给宿主网页嗅探。
 """
 import html
 import json
@@ -29,13 +30,14 @@ except ImportError:
 NAME = "片库"
 HOST = "https://4k01.pianku.online"
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-      "Chrome/131.0.0.0 Safari/537.36")
-PAGE_SIZE = 24
+      "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
+PAGE_SIZE = 30
 CLASSES = [
     {"type_id": "20", "type_name": "电影"},
     {"type_id": "37", "type_name": "剧集"},
     {"type_id": "43", "type_name": "动漫"},
     {"type_id": "45", "type_name": "综艺"},
+    {"type_id": "47", "type_name": "B站"},
     {"type_id": "21", "type_name": "动作片"},
     {"type_id": "22", "type_name": "喜剧片"},
     {"type_id": "23", "type_name": "爱情片"},
@@ -45,32 +47,42 @@ CLASSES = [
     {"type_id": "27", "type_name": "战争片"},
     {"type_id": "28", "type_name": "惊悚片"},
     {"type_id": "29", "type_name": "犯罪片"},
-    {"type_id": "30", "type_name": "冒险片"},
+    {"type_id": "30", "type_name": "冒险篇"},
     {"type_id": "31", "type_name": "动画片"},
-    {"type_id": "32", "type_name": "奇幻片"},
-    {"type_id": "33", "type_name": "悬疑片"},
-    {"type_id": "34", "type_name": "灾难片"},
+    {"type_id": "32", "type_name": "悬疑片"},
+    {"type_id": "33", "type_name": "武侠片"},
+    {"type_id": "34", "type_name": "奇幻片"},
     {"type_id": "35", "type_name": "纪录片"},
-    {"type_id": "36", "type_name": "同性片"},
+    {"type_id": "36", "type_name": "其他片"},
     {"type_id": "38", "type_name": "国产剧"},
     {"type_id": "39", "type_name": "港台剧"},
-    {"type_id": "40", "type_name": "日韩剧"},
-    {"type_id": "41", "type_name": "欧美剧"},
-    {"type_id": "42", "type_name": "海外剧"},
+    {"type_id": "40", "type_name": "欧美剧"},
+    {"type_id": "41", "type_name": "日韩剧"},
+    {"type_id": "42", "type_name": "其他剧"},
     {"type_id": "44", "type_name": "动漫"},
-    {"type_id": "48", "type_name": "大陆综艺"},
-    {"type_id": "49", "type_name": "港台综艺"},
-    {"type_id": "50", "type_name": "日韩综艺"},
+    {"type_id": "46", "type_name": "综艺"},
+    {"type_id": "48", "type_name": "番剧（B站）"},
+    {"type_id": "49", "type_name": "国创（B站）"},
+    {"type_id": "50", "type_name": "电影（B站）"},
+    {"type_id": "51", "type_name": "电视剧（B站）"},
 ]
 CLASS_IDS = {x["type_id"] for x in CLASSES}
 DETAIL_RE = re.compile(r"/voddetail/(\d+)\.html", re.I)
 PLAY_RE = re.compile(r"/vodplay/(\d+)-(\d+)-(\d+)\.html", re.I)
-PAGER_RE = re.compile(
-    r'<(?:span|em)[^>]+class=["\'][^"\']*(?:num|page)[^"\']*["\'][^>]*>\s*(\d+)\s*/\s*(\d+)\s*</',
-    re.I | re.S)
 PLATFORM_RE = re.compile(
-    r"腾讯|优酷|奇异|爱奇艺|B站|bilibili|芒果|搜狐|PPTV|咪咕|抖音|乐视|AcFun|qq|qiyi|youku",
+    r"腾讯|优酷|奇异|爱奇艺|B站|bilibili|芒果|搜狐|PPTV|咪咕|抖音|乐视|AcFun",
     re.I)
+MEDIA_RE = re.compile(r"\.(?:m3u8|mp4|m4v)(?:\?|$)", re.I)
+PAGE_CURRENT_RE = re.compile(
+    r'<span[^>]+class="[^"]*page_current[^"]*"[^>]*>\s*(\d+)\s*<', re.I)
+PAGE_TAIL_RE = re.compile(
+    r'<a[^>]+href="([^"]+)"[^>]*title="尾页"', re.I)
+PAGE_TAIL_RE2 = re.compile(
+    r'<a[^>]+title="尾页"[^>]*href="([^"]+)"', re.I)
+PAGE_NUM_RE = re.compile(r"-(\d+)(?:-*)\.html$")
+CF_TITLE_RE = re.compile(
+    r"<title>\s*just a moment|__cf_chl|cf-browser-verification|"
+    r"checking your browser|verify you are human", re.I)
 
 
 class _Node:
@@ -79,9 +91,17 @@ class _Node:
         self.attrs = dict(attrs)
         self.children = []
 
-    def text(self):
-        return re.sub(r"\s+", " ", " ".join(
-            x.text() if isinstance(x, _Node) else str(x) for x in self.children)).strip()
+    def text(self, exclude=()):
+        excl = set(exclude or ())
+        parts = []
+        for child in self.children:
+            if isinstance(child, _Node):
+                if excl and set(child.attrs.get("class", "").split()) & excl:
+                    continue
+                parts.append(child.text(excl))
+            else:
+                parts.append(str(child))
+        return re.sub(r"\s+", " ", " ".join(parts)).strip()
 
     def find(self, cls="", tag="", attr="", value=None):
         out = []
@@ -214,9 +234,7 @@ class Spider(_Base):
         try:
             with self.opener.open(Request(url, headers=self.header), timeout=self.timeout) as response:
                 text = response.read(4 * 1024 * 1024).decode("utf-8-sig", "replace")
-            lower = text.lower()
-            if (not text or "cloudflare" in lower or "正在进行安全验证" in text or
-                    "challenge-platform" in lower or "verify you are human" in lower):
+            if not text or CF_TITLE_RE.search(text):
                 self._last_error = "站点返回 Cloudflare 人机验证页"
                 return ""
             self._last_error = ""
@@ -253,17 +271,22 @@ class Spider(_Base):
                 remark_node = _first(anchor.find_contains("pic-text"))
             remark = _safe(remark_node.text())
             seen.add(vid)
-            item = {"vod_id": vid, "vod_name": title, "vod_pic": _abs(self.host, pic),
-                    "vod_remarks": remark}
-            out.append(item)
+            out.append({"vod_id": vid, "vod_name": title, "vod_pic": _abs(self.host, pic),
+                        "vod_remarks": remark})
         return out
 
     def _paged(self, text, page):
         items = self._cards(text)
-        match = PAGER_RE.search(text or "")
-        current = _int(match.group(1), page) if match else page
-        pages = _int(match.group(2), 1) if match else 1
-        return {"page": current, "pagecount": max(1, pages),
+        current, pages = page, 1
+        match = PAGE_CURRENT_RE.search(text or "")
+        if match:
+            current = _int(match.group(1), page)
+        tail = PAGE_TAIL_RE.search(text or "") or PAGE_TAIL_RE2.search(text or "")
+        if tail:
+            num = PAGE_NUM_RE.search(tail.group(1))
+            if num:
+                pages = _int(num.group(1), 1)
+        return {"page": max(1, current), "pagecount": max(1, pages),
                 "limit": max(1, len(items) or PAGE_SIZE), "total": 0, "list": items}
 
     def homeContent(self, filter=False):
@@ -277,7 +300,7 @@ class Spider(_Base):
         page = max(1, _int(pg, 1))
         tid = str(tid or "")
         if tid not in CLASS_IDS:
-            return {"page": page, "pagecount": 1, "limit": PAGE_SIZE, "total": 0, "list": []}
+            return {"page": page, "pagecount": max(1, page), "limit": PAGE_SIZE, "total": 0, "list": []}
         path = "/vodtype/%s.html" % tid if page == 1 else "/vodtype/%s-%d.html" % (tid, page)
         return self._paged(self._get(path, 120), page)
 
@@ -285,22 +308,26 @@ class Spider(_Base):
         page = max(1, _int(pg, 1))
         key = str(key or "").strip()
         if not key:
-            return {"page": page, "pagecount": 1, "limit": 1, "total": 0, "list": []}
-        path = "/vodsearch/%s.html?wd=%s" % ("-" * 13, quote(key, safe=""))
+            return {"page": page, "pagecount": max(1, page), "limit": 1, "total": 0, "list": []}
+        path = "/vodsearch/-------------.html?wd=%s" % quote(key, safe="")
         if page > 1:
             path += "&page=%d" % page
         return self._paged(self._get(path, 0), page)
 
     def _detail_base(self, root, vid):
-        title = _safe(_first(root.find("detail-title", "h1")).text())
-        if not title:
-            title = _safe(_first(root.find(tag="h1")).text())
+        title_node = _first(root.find("detail-title", "h1"))
+        if not title_node.tag:
+            title_node = _first(root.find(tag="h1"))
+        title = _safe(title_node.text(exclude=("detail-remarks",)))
         if not title:
             return None
+        remarks_node = _first(root.find("detail-remarks"))
+        remarks = _safe(remarks_node.text()) if remarks_node.tag else ""
+
         cover = ""
-        detail_pic = _first(root.find_contains("detail-pic"))
-        image = _first(detail_pic.find(tag="img")) if detail_pic else _Node()
-        if image:
+        poster = _first(root.find("detail-poster"))
+        if poster.tag:
+            image = _first(poster.find(tag="img"))
             cover = image.attrs.get("data-original") or image.attrs.get("data-src") or image.attrs.get("src", "")
         if not cover:
             for node in root.find(tag="img"):
@@ -310,24 +337,26 @@ class Spider(_Base):
                     break
 
         cat_name = area = year = actor = director = ""
-        meta_box = _first(root.find_contains("detail-meta"))
-        meta_nodes = meta_box.find(tag="span") if meta_box else root.find(tag="span")
-        for node in meta_nodes:
-            text = _safe(node.text())
-            if text.startswith("分类"):
-                cat_name = _safe(re.sub(r"^分类\s*[：:]?", "", text))
-            elif text.startswith("年份"):
-                year = _safe(re.sub(r"^年份\s*[：:]?", "", text))
-            elif text.startswith("地区"):
-                area = _safe(re.sub(r"^地区\s*[：:]?", "", text))
-            elif text.startswith("主演"):
-                actor = _safe(re.sub(r"^主演\s*[：:]?", "", text))
-            elif text.startswith("导演"):
-                director = _safe(re.sub(r"^导演\s*[：:]?", "", text))
-        desc_node = _first(root.find_contains("detail-desc"))
-        overview = _safe(desc_node.text()) if desc_node else ""
+        for box in root.find("detail-meta"):
+            for node in box.find(tag="span"):
+                text = _safe(node.text())
+                if text.startswith("分类"):
+                    cat_name = _safe(re.sub(r"^分类\s*[：:]\s*", "", text))
+                elif text.startswith("年份"):
+                    year = _safe(re.sub(r"^年份\s*[：:]\s*", "", text))
+                elif text.startswith("地区"):
+                    area = _safe(re.sub(r"^地区\s*[：:]\s*", "", text))
+                elif text.startswith("主演"):
+                    actor = _safe(re.sub(r"^主演\s*[：:]\s*", "", text))
+                elif text.startswith("导演"):
+                    director = _safe(re.sub(r"^导演\s*[：:]\s*", "", text))
+        desc_box = _first(root.find("detail-desc"))
+        overview = ""
+        if desc_box.tag:
+            paragraph = _first(desc_box.find(tag="p"))
+            overview = _safe(paragraph.text()) if paragraph.tag else _safe(desc_box.text())
         return {"vod_id": str(vid), "vod_name": title, "vod_pic": _abs(self.host, cover),
-                "vod_remarks": year, "vod_actor": actor, "vod_director": director,
+                "vod_remarks": remarks or year, "vod_actor": actor, "vod_director": director,
                 "vod_area": area, "vod_year": year, "type_name": cat_name,
                 "vod_content": overview}
 
@@ -374,7 +403,6 @@ class Spider(_Base):
         if not groups:
             return {"list": []}
 
-        # 自有线路优先，正版平台线路排到末尾，避免默认线路直接落到外部网页。
         ordered = sorted(zip(from_names, groups), key=lambda x: bool(PLATFORM_RE.search(x[0])))
         vod["vod_play_from"] = "$$$".join(x[0] for x in ordered)
         vod["vod_play_url"] = "$$$".join(x[1] for x in ordered)
@@ -402,15 +430,32 @@ class Spider(_Base):
         except (TypeError, ValueError):
             return {}
 
+    def _validate_media(self, url, referer=""):
+        try:
+            headers = dict(self.header)
+            if referer:
+                headers["Referer"] = referer
+            with self.opener.open(Request(url, headers=headers), timeout=min(12, self.timeout)) as response:
+                head = response.read(512)
+                ctype = str(response.headers.get("Content-Type") or "").lower()
+            if b"#EXTM3U" in head:
+                return True
+            return "video/" in ctype or "audio/" in ctype or "mpegurl" in ctype
+        except Exception:
+            return False
+
     def playerContent(self, flag, id, vipFlags=None):
         page_url = self._play_url(id)
         if not page_url:
             return {"parse": 1, "jx": 0, "playUrl": "", "url": "", "header": {"User-Agent": UA}}
         cfg = self._player_config(self._get(page_url, 0))
         media = str(cfg.get("url") or "").replace("\\/", "/").strip()
-        if re.match(r"^https?://", media) and re.search(r"\.(?:m3u8|mp4|m4v)(?:\?|$)", media, re.I):
-            return {"parse": 0, "jx": 0, "playUrl": "", "url": media,
-                    "header": {"User-Agent": UA, "Referer": page_url}}
+        if re.match(r"^https?://", media) and MEDIA_RE.search(media):
+            if self._validate_media(media, page_url):
+                return {"parse": 0, "jx": 0, "playUrl": "", "url": media,
+                        "header": {"User-Agent": UA, "Referer": page_url}}
+            return {"parse": 1, "jx": 0, "playUrl": "", "url": page_url,
+                    "header": {"User-Agent": UA, "Referer": self.host + "/"}}
         if re.match(r"^https?://", media):
             return {"parse": 1, "jx": 0, "playUrl": "", "url": media,
                     "header": {"User-Agent": UA, "Referer": self.host + "/"}}
@@ -418,7 +463,7 @@ class Spider(_Base):
                 "header": {"User-Agent": UA, "Referer": self.host + "/"}}
 
     def isVideoFormat(self, url):
-        return bool(re.search(r"\.(?:m3u8|mp4|m4v)(?:\?|$)", str(url or ""), re.I))
+        return bool(MEDIA_RE.search(str(url or "")))
 
     def manualVideoCheck(self):
         return False
