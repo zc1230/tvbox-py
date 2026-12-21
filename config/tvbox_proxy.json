@@ -1550,15 +1550,6 @@
       "filterable": 0
     },
     {
-      "key": "py_src_b56a873b",
-      "name": "[动漫]咕咕番",
-      "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%8A%A8%E6%BC%AB/%E5%92%95%E5%92%95%E7%95%AA.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "py_src_fb249119",
       "name": "[动漫]动漫共和国",
       "type": 3,
