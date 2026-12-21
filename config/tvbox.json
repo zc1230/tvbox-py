@@ -191,15 +191,6 @@
       "filterable": 0
     },
     {
-      "key": "py_src_e5c7acc7",
-      "name": "[影视]动漫共和国",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%BD%B1%E8%A7%86/%E5%8A%A8%E6%BC%AB%E5%85%B1%E5%92%8C%E5%9B%BD.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "py_src_8d770604",
       "name": "[影视]壳儿",
       "type": 3,
@@ -1554,6 +1545,24 @@
       "name": "[18+]51吃瓜",
       "type": 3,
       "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/18%2B/51%E5%90%83%E7%93%9C.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_b56a873b",
+      "name": "[动漫]咕咕番",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%8A%A8%E6%BC%AB/%E5%92%95%E5%92%95%E7%95%AA.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_fb249119",
+      "name": "[动漫]动漫共和国",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/zc1230/tvbox-py/main/sources/%E5%8A%A8%E6%BC%AB/%E5%8A%A8%E6%BC%AB%E5%85%B1%E5%92%8C%E5%9B%BD.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
