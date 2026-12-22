@@ -1550,6 +1550,24 @@
       "filterable": 0
     },
     {
+      "key": "py_src_88a53388",
+      "name": "[动漫]次元城动漫",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E5%8A%A8%E6%BC%AB/%E6%AC%A1%E5%85%83%E5%9F%8E%E5%8A%A8%E6%BC%AB.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_AGE_33af2486",
+      "name": "[动漫]AGE动漫",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E5%8A%A8%E6%BC%AB/AGE%E5%8A%A8%E6%BC%AB.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "py_src_fb249119",
       "name": "[动漫]动漫共和国",
       "type": 3,
