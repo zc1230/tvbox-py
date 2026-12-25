@@ -146,15 +146,6 @@
       "filterable": 0
     },
     {
-      "key": "py_4k_b5d7c148",
-      "name": "[影视]4k影视",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D4k%E5%BD%B1%E8%A7%86.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "py_AI_b6897769",
       "name": "[影视]懂片帝AI",
       "type": 3,
@@ -236,10 +227,10 @@
       "filterable": 0
     },
     {
-      "key": "py_src_b67d6f51",
-      "name": "[影视]橘汁",
+      "key": "py_src_63abf82b",
+      "name": "[影视]番茄酱",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E5%BD%B1%E8%A7%86/%E6%A9%98%E6%B1%81.py",
+      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E5%BD%B1%E8%A7%86/%E7%95%AA%E8%8C%84%E9%85%B1.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -330,15 +321,6 @@
       "name": "[影视]新云帧享",
       "type": 3,
       "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E5%BD%B1%E8%A7%86/%E1%B5%80%E2%81%B4%E6%96%B0%E4%BA%91%E5%B8%A7%E4%BA%AB.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "py_src_313e75af",
-      "name": "[影视]咸鱼影视",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E5%BD%B1%E8%A7%86/%E1%B5%80%E2%81%B4%E5%92%B8%E9%B1%BC%E5%BD%B1%E8%A7%86.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -465,15 +447,6 @@
       "name": "[影视]视觉影院",
       "type": 3,
       "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E8%A7%86%E8%A7%89%E5%BD%B1%E9%99%A2.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "py_src_ff9eb274",
-      "name": "[影视]蓝光影视",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E8%93%9D%E5%85%89%E5%BD%B1%E8%A7%86.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -722,15 +695,6 @@
       "filterable": 0
     },
     {
-      "key": "py_src_c3a09402",
-      "name": "[影视]哔哩聚合",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D%E5%93%94%E5%93%A9%E8%81%9A%E5%90%88.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "py_src_47c09778",
       "name": "[影视]厂长影视",
       "type": 3,
@@ -902,15 +866,6 @@
       "filterable": 0
     },
     {
-      "key": "py_555_a947ad7a",
-      "name": "[影视]555影视",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D555%E5%BD%B1%E8%A7%86.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "py_55_0f2fe8e2",
       "name": "[影视]55影院",
       "type": 3,
@@ -924,6 +879,15 @@
       "name": "[影视]6v磁力电影",
       "type": 3,
       "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E5%BD%B1%E8%A7%86/%5B%E5%BD%B1%E8%A7%86%5D6v%E7%A3%81%E5%8A%9B%E7%94%B5%E5%BD%B1.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "py_src_dc5ff325",
+      "name": "[影视]半月",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E5%BD%B1%E8%A7%86/%E1%B5%80%E2%81%B4%E5%8D%8A%E6%9C%88.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -1208,28 +1172,10 @@
       "filterable": 0
     },
     {
-      "key": "py_src_dc7b9924",
-      "name": "[18+][瑟影]八度视频",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/18%2B/%5B%E7%91%9F%E5%BD%B1%5D%E5%85%AB%E5%BA%A6%E8%A7%86%E9%A2%91.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "py_src_399df590",
       "name": "[18+][瑟影]四色视频",
       "type": 3,
       "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/18%2B/%5B%E7%91%9F%E5%BD%B1%5D%E5%9B%9B%E8%89%B2%E8%A7%86%E9%A2%91.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "py_src_a9065e4b",
-      "name": "[18+][瑟影]一直看",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/18%2B/%5B%E7%91%9F%E5%BD%B1%5D%E4%B8%80%E7%9B%B4%E7%9C%8B.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -1442,15 +1388,6 @@
       "filterable": 0
     },
     {
-      "key": "py_src_ba7dc47b",
-      "name": "[18+]半月",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/18%2B/%E1%B5%80%E2%81%B4%E5%8D%8A%E6%9C%88.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "py_src_1842aa40",
       "name": "[18+]为天地立心",
       "type": 3,
@@ -1595,15 +1532,6 @@
       "filterable": 0
     },
     {
-      "key": "py_JRKAN_546d2020",
-      "name": "[直播]JRKAN直播",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E7%9B%B4%E6%92%AD/JRKAN%E7%9B%B4%E6%92%AD.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "py_src_11d8baeb",
       "name": "[直播]央视频",
       "type": 3,
@@ -1662,15 +1590,6 @@
       "name": "[短剧]黑桃短剧",
       "type": 3,
       "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E7%9F%AD%E5%89%A7/%E9%BB%91%E6%A1%83%E7%9F%AD%E5%89%A7.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "py_src_93082c86",
-      "name": "[短剧]番茄酱",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/zc1230/tvbox-py@main/sources/%E7%9F%AD%E5%89%A7/%E7%95%AA%E8%8C%84%E9%85%B1.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
